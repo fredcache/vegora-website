@@ -19,6 +19,7 @@ Cloudflare Pages will automatically redeploy when changes are pushed to the `mai
 ## Notes
 
 - The storefront is an enquiry-led catalogue. Confirm supplier availability, product specifications, shipping, duties and final price before accepting an order.
-- Product images are illustrative catalogue imagery and should be replaced with accurate, product-specific images before paid advertising.
+- Embedded product photos are taken from the linked supplier listings; where a direct image is unavailable, the product links to its supplier gallery. Verify the live listing before ordering.
+- Indicative USD targets are estimates based on listed supplier prices, not guaranteed offers; they exclude shipping, duties, taxes, payment fees and other landed costs.
 - Do not commit supplier contact lists, private pricing, credentials, customer data or confidential documents to this public repository.
 - The cart and WhatsApp enquiry flow do not process card payments or automatically fulfil orders.
